@@ -123,6 +123,7 @@
                   "workflows/integrations/gohighlevel",
                   "workflows/integrations/google-calendar",
                   "workflows/integrations/google-sheets",
+                  "workflows/integrations/google-workspace",
                   "workflows/integrations/granola",
                   "workflows/integrations/hubspot",
                   "workflows/integrations/jira",
